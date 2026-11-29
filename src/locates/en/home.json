@@ -1,0 +1,68 @@
+{
+  "bold": "Justice is earned through strong arguments and sound defense",
+  "description": "Mahmoud Badary Law Firm & Legal Consultancy",
+  "hero-btn1": "Our Services",
+  "hero-btn2": "Request a Consultation",
+  "about-title": "__ ABOUT THE FIRM __",
+  "about-heading": "A Legal Institution Built Around the Strength of Argument.",
+  "about-description": "Mahmoud Badary Law Firm & Legal Consultancy aims to provide legal services and help clients understand their rights and take appropriate legal steps, with professionalism, confidentiality, and commitment.",
+  "about-btn": "Learn More About Us",
+  "practice-area-title": "__ OUR LEGAL PRACTICE AREAS __",
+  "practice-area-heading": "Legal Areas We Cover",
+  "practice-area-description": "The firm's legal services cover a range of practice areas, helping clients address different legal matters.",
+  "areas": [
+    {
+      "logo": "bi bi-bank",
+      "name": "Civil & Commercial Cases"
+    },
+    {
+      "logo": "bi bi-shield-exclamation",
+      "name": "Criminal Cases"
+    },
+    {
+      "logo": "bi bi-people",
+      "name": "Family & Personal Status Cases"
+    }
+  ],
+  "philosophy-title": "__ OUR PHILOSOPHY __",
+  "philosophy-heading": "Justice Is Not Won Through Slogans.",
+  "philosophy-description": "Justice is not attained through slogans, but through the strength of argument and the soundness of defense.",
+  "services-title": "__ OUR  LEGAL SERVICES __",
+  "services-heading":"Legal Services for Different Needs.",
+  "services-description":"The firm offers a range of legal services to assist clients with various legal matters and procedures.",
+  "services": [
+    {
+      "logo": "bi bi-chat-square-text",
+      "name": "Legal Consultation"
+    },
+    {
+      "logo": "bi bi-file-earmark-text",
+      "name": "Contract Drafting & Review"
+    },
+    {
+      "logo": "bi bi-file-earmark-check",
+      "name": "Powers of Attorney"
+    },
+    {
+      "logo": "bi bi-clipboard2-check",
+      "name": "Legal Procedures"
+    }
+  ],
+  "location-title": "__ OUR LOCATIONS __",
+  "location-heading": "Visit Our Offices",
+  "locations": [
+    {
+      "icon": "bi bi-geo-alt",
+      "title": "Assiut Office:",
+      "location": "32 El Gomhoria Street, Om El Qura Tower, Assiut, Egypt."
+    },
+    {
+      "icon": "bi bi-geo-alt",
+      "title": "Cairo Office:",
+      "location": "Nasr City, Cairo, Egypt."
+    }
+  ],
+  "contact-title": "__ GET IN TOUCH __",
+  "contact-heading": "For inquiries, contact Mahmoud Badary Law Firm & Legal Consultancy.",
+  "contact-btn": "Contact Us"
+}

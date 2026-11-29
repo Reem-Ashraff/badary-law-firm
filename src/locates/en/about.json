@@ -1,0 +1,74 @@
+{
+    "hero-title": "__ ABOUT US __",
+    "hero-heading": "A Legal Institution Built Around the Strength of Argument.",
+    "hero-description": "Mahmoud Badary Law Firm & Legal Consultancy provides legal services and helps clients understand their rights and take appropriate legal steps, guided by professionalism, confidentiality, and commitment.",
+    "who-title": "__ WHO WE ARE __",
+    "who-heading": "Legal Practice & Consultancy",
+    "who-description1": "Mahmoud Badary Law Firm & Legal Consultancy is dedicated to providing legal services and helping clients understand their rights and take appropriate legal steps.",
+    "who-description2": "The firm's services include legal consultations, contract drafting and review, powers of attorney, legal procedures, and representation in various legal practice areas.",
+    "what-title": "__ WHAT WE DO __",
+    "what-heading": "Legal Services for Different Needs.",
+    "what-description": "The firm offers a range of legal services and handles various legal matters to help clients understand their rights and take appropriate legal steps.",
+    "services-title": "Legal Consultation & Documentation",
+    "services": [
+        {
+            "logo": "bi bi-chat-square-text",
+            "name": "Legal Consultation"
+        },
+        {
+            "logo": "bi bi-file-earmark-text",
+            "name": "Contract Drafting & Review"
+        },
+        {
+            "logo": "bi bi-file-earmark-check",
+            "name": "Powers of Attorney"
+        },
+        {
+            "logo": "bi bi-clipboard2-check",
+            "name": "Legal Procedures"
+        }
+    ],
+    "areas-title": "Legal Practice Areas",
+    "areas": [
+        {
+            "logo": "bi bi-bank",
+            "name": "Civil & Commercial Cases"
+        },
+        {
+            "logo": "bi bi-shield-exclamation",
+            "name": "Criminal Cases"
+        },
+        {
+            "logo": "bi bi-people",
+            "name": "Family & Personal Status Cases"
+        }
+    ],
+    "purpose-title": "__ OUR PURPOSE __",
+    "purpose-heading": "Helping Clients Understand Their Rights.",
+    "purpose-description": "We aim to provide legal services that help our clients understand their rights and take appropriate legal steps.",
+    "commitment-title": "__ OUR COMMITMENT __",
+    "commitment-heading": "The Principles Behind Our Legal Services.",
+    "commitments": [
+        {
+            "icon": "bi bi-briefcase",
+            "name": "Professionalism",
+            "description": "A professional approach to providing legal services."
+        },
+        {
+            "icon": "bi bi-shield-lock",
+            "name": "Confidentiality",
+            "description": "Respect the privacy of clients and handle their legal matters with care and discretion."
+        },
+        {
+            "icon": "bi bi-patch-check",
+            "name": "Commitment",
+            "description": "Commitment to helping clients understand their rights and legal steps."
+        }
+    ],
+    "philosophy-title": "__ OUR PHILOSOPHY __",
+    "philosophy-heading": "Justice Is Not Won Through Slogans.",
+    "philosophy-description": "Justice is not attained through slogans, but through the strength of argument and the soundness of defense.",
+    "contact-title": "__ GET IN TOUCH __",
+    "contact-heading": "For inquiries, contact Mahmoud Badary Law Firm & Legal Consultancy.",
+    "contact-btn": "Contact Us"
+}

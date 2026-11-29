@@ -1,0 +1,56 @@
+{
+    "hero-title": "__ CONTRACT DRAFTING & REVIEW __",
+    "hero-heading": "Professional Legal Support for Your Contracts",
+    "hero-description": "Whether you need a new contract drafted or an existing agreement reviewed, submit your request to our office.",
+    "help-title": "__ How Can We Help You? __",
+    "helpItems": [
+        {
+            "icon": "bi bi-file-earmark-plus",
+            "title": "Contract Drafting",
+            "description": "Request the preparation of a new contract based on the details and requirements you provide."
+        },
+        {
+            "icon": "bi bi-file-earmark-text",
+            "title": "Contract Review",
+            "description": "Submit an existing contract for legal review and discussion with the office."
+        }
+    ],
+    "form-heading": "__ Submit Your Contract Request __",
+    "form-description": "Fill in the form below and we'll get back to you as soon as possible.",
+    "requestType": "Request Type",
+    "draft": "Draft a New Contract",
+    "review": "Review an Existing Contract",
+    "contractType": "Contract Type",
+    "selectType": "Select contract type",
+    "form-fullName": "Full Name",
+    "form-phone": "Phone Number",
+    "otherParty": "Other Party (Optional)",
+    "details": "Contract Details",
+    "upload": "Upload Existing Contract",
+    "uploadHint": "Click to attach a file (Optional)",
+    "uploadType":"(PDF, DOC, DOCX)",
+    "privacy": "I agree to the privacy policy.",
+    "submit": "Submit Request",
+    "submitting": "Submitting...",
+    "privacyError":"Please accept the privacy policy",
+    "requiredError": "Please fill in all required fields.",
+    "error": "Something went wrong. Please try again.",
+    "what-happens-title":"__ What Happens Next? __",
+    "whatHappensItems":[
+        {
+            "number":"1",
+            "title":"Submit Your Request",
+            "description":"Share your contact details and contract requirements."
+        },
+        {
+            "number":"2",
+            "title":"Office Review",
+            "description":"The office reviews your request and any submitted documents."
+        },
+        {
+            "number":"3",
+            "title":"Contact & Discuss",
+            "description":"The office contacts you by phone or WhatsApp to discuss the details."
+        }
+    ]
+}

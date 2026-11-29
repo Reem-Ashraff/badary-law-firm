@@ -1,0 +1,412 @@
+.contract-main .hero-section {
+    /* height: 60vh; */
+    /* padding: 8vmin 10vmin 0vmin; */
+    padding: 22vmin 10vmin 11vmin;
+
+    background-image: url(../../assets/cta-background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.contract-main .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.contract-main .hero-text h1 {
+    font-size: 5vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.3vmin;
+    margin-bottom: 3vmin !important;
+    padding-bottom: 0vmin !important;
+}
+
+.contract-main .hero-text h3 {
+    font-size: 3.2vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.contract-main .hero-text p {
+    font-size: 2.8vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.contract-main .help-section {
+    padding: 10vmin 10vmin 0vmin;
+}
+
+.contract-main .help-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+    font-weight: 400;
+}
+
+.contract-main .help-section .item {
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 49%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.contract-main .help-section .item i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.contract-main .help-section .item .item-name {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.07vmin;
+    margin-bottom: 2vmin;
+}
+
+.contract-main .help-section .item .item-description {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+    margin-bottom: 0vmin !important;
+}
+
+.contract-main .form-section {
+    padding: 10vmin 10vmin;
+}
+
+.contract-main .form-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+    text-align: center;
+}
+
+.contract-main .form-section p {
+    text-align: center;
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+
+/* .contract-main .form-section form{
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 5vmin 5vmin;
+} */
+.contract-main .form-section form label {
+    font-size: 2.7vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+}
+
+.contract-main .form-section form #type button {
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    color: var(--text-secondary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1vmin 2vmin;
+    transition: 0.3s;
+}
+
+.contract-main .form-section form .input {
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1.5vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+.contract-main .form-section form .file-div {
+    background-color: var(--background-color);
+    border: 0.2vmin dashed var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 2vmin 3vmin;
+    /* font-size: 2.5vmin; */
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+.contract-main .form-section form .contract-upload {
+    cursor: pointer;
+}
+
+.contract-main .form-section form .file-div i {
+    color: var(--text-secondary);
+    font-size: 3vmin;
+    transform: rotate(45deg);
+}
+
+html[lang="en"] .contract-main .form-section form .file-div i {
+    margin-right: 2vmin;
+}
+
+html[lang="ar"] .contract-main .form-section form .file-div i {
+    margin-left: 2vmin;
+}
+
+.contract-main .form-section form .file-div .upload-text {
+    color: var(--text-secondary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.1vmin;
+}
+
+.contract-main .form-section form .file-div .upload-text small {
+    color: var(--text-primary);
+    font-size: 2.1vmin;
+    letter-spacing: 0.1vmin;
+}
+
+html[lang="en"] .contract-main .form-section form #type button:first-of-type {
+    margin-right: 5vmin;
+}
+
+html[lang="ar"] .contract-main .form-section form #type button:first-of-type {
+    margin-left: 5vmin;
+}
+
+.contract-main .form-section form #type .active {
+    background-color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    color: var(--background-color);
+    font-size: 2.5vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1vmin 2vmin;
+    transition: 0.3s;
+}
+
+.contract-main .form-section form #type {
+    margin-bottom: 3vmin;
+}
+
+.international-phone-input {
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1.5vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+.international-phone-input input {
+    background-color: var(--background-color);
+    border: none;
+    color: var(--text-primary);
+}
+
+form input:focus {
+    box-shadow: 0vmin 0vmin 0.5vmin var(--text-secondary) !important;
+    outline: none !important;
+}
+
+.international-phone-input input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+form textarea:focus {
+    box-shadow: 0vmin 0vmin 0.5vmin var(--text-secondary) !important;
+    outline: none !important;
+}
+
+.international-phone-input.rtl {
+    direction: rtl;
+}
+
+.international-phone-input.ltr {
+    direction: ltr;
+}
+
+.international-phone-input.rtl .PhoneInputInput {
+    text-align: right;
+}
+
+.international-phone-input.ltr .PhoneInputInput {
+    text-align: left;
+}
+
+.international-phone-input.rtl .PhoneInputCountry {
+    margin-right: 0vmin;
+    margin-left: 1vmin;
+}
+
+.international-phone-input.rtl .PhoneInputCountrySelectArrow {
+    margin-right: 1.5vmin;
+    margin-left: 0vmin;
+}
+
+.international-phone-input.ltr .PhoneInputCountrySelectArrow {
+    margin-left: 1.5vmin;
+    margin-right: 0vmin;
+}
+
+.contract-main .form-section .check {
+    margin-bottom: 3vmin;
+}
+
+.contract-main .form-section .check label {
+    margin-bottom: 0vmin;
+}
+
+html[lang="en"] .contract-main .form-section form .check label {
+    margin-left: 3vmin;
+}
+
+html[lang="ar"] .contract-main .form-section form .check label {
+    margin-right: 3vmin;
+}
+
+.contract-main .form-section form .submit {
+    background-color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 0vmin;
+    color: var(--background-color);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.contract-main .form-section form .submit:hover {
+    background-color: var(--hover-color);
+    color: var(--text-secondary);
+}
+
+.contract-main .form-section form .input::placeholder {
+    color: var(--text-secondary);
+}
+
+.contract-main .form-section form input::placeholder {
+    color: var(--text-secondary);
+}
+
+
+.contract-main .what-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/sevices-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.contract-main .what-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.contract-main .what-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 8vmin;
+    font-weight: 400;
+}
+
+.contract-main .what-section .service {
+    padding: 4vmin 5.5vmin;
+    width: 30%;
+}
+
+html[lang="en"] .contract-main .what-section .service {
+    border-right: 0.2vmin solid var(--text-secondary);
+}
+
+html[lang="ar"] .contract-main .what-section .service {
+    border-left: 0.2vmin solid var(--text-secondary);
+}
+
+html[lang="en"] .contract-main .what-section .service:last-child {
+    border-right: none;
+}
+
+html[lang="ar"] .contract-main .what-section .service:last-child {
+    border-left: none;
+}
+
+.contract-main .what-section .service .number {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    margin-bottom: 3vmin;
+    border: 0.3vmin solid var(--text-secondary);
+    border-radius: 50%;
+    padding: 0.4vmin 2.5vmin;
+}
+
+.contract-main .what-section .service .service-name {
+    color: var(--text-secondary);
+    font-size: 2.8vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 2vmin;
+    font-weight: 500;
+}
+
+.contract-main .what-section .service .service-description {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.07vmin;
+}
+
+@media (max-width: 768px) {
+    .contract-main .help-section .item {
+        width: 100%;
+    }
+
+    .contract-main .help-section .items {
+        gap: 4vmin 0vmin;
+    }
+}
+
+@media (max-width: 1024px) {
+    .contract-main .form-section form {
+        width: 100% !important;
+    }
+
+    .contract-main .what-section .service {
+        padding: 4vmin 0vmin;
+        width: 100%;
+        border: none !important;
+    }
+}

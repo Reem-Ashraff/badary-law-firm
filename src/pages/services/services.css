@@ -1,0 +1,373 @@
+.services-main .hero-section {
+    /* height: 60vh; */
+    /* padding: 8vmin 10vmin 0vmin; */
+    padding: 22vmin 10vmin 11vmin;
+
+    background-image: url(../../assets/contact-background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.services-main .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.services-main .hero-text h1 {
+    font-size: 5vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.3vmin;
+    margin-bottom: 3vmin !important;
+    padding-bottom: 0vmin !important;
+}
+
+.services-main .hero-text h3 {
+    font-size: 3.2vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.services-main .hero-text p {
+    font-size: 2.8vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.services-main .hero-text .hero-buttons {
+    margin-top: 6vmin;
+}
+
+.services-main .hero-text .hero-buttons .link:first-child button {
+    background-color: var(--text-secondary);
+    color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 3vmin;
+    transition: 0.3s;
+}
+
+.services-main .hero-text .hero-buttons .link:last-child button {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 3vmin;
+    transition: 0.3s;
+}
+
+.services-main .hero-text .hero-buttons .link:last-child button:hover {
+    background-color: var(--hover-color);
+}
+
+.services-main .area-section {
+    padding: 10vmin 10vmin;
+}
+
+.services-main .area-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+    font-weight: 400;
+}
+
+.services-main .area-section .areas {
+    margin-bottom: 5vmin;
+}
+
+.services-main .area-section .area {
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 32.3%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.services-main .area-section .area i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.services-main .area-section .area .area-name {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.services-main .area-section .service {
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 23.8%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.services-main .area-section .service i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.services-main .area-section .service .service-name {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.services-main .help-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/sevices-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.services-main .help-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.services-main .help-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 8vmin;
+    font-weight: 400;
+}
+
+/* .services-main .help-section .services{
+    gap: 5vmin;
+} */
+.services-main .help-section .service {
+    padding: 4vmin 5.5vmin;
+    width: 30%;
+}
+
+html[lang="en"] .services-main .help-section .service {
+    border-right: 0.2vmin solid var(--text-secondary);
+}
+
+html[lang="ar"] .services-main .help-section .service {
+    border-left: 0.2vmin solid var(--text-secondary);
+}
+
+html[lang="en"] .services-main .help-section .service:last-child {
+    border-right: none;
+}
+
+html[lang="ar"] .services-main .help-section .service:last-child {
+    border-left: none;
+}
+
+.services-main .help-section .service .number {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    margin-bottom: 3vmin;
+    border: 0.3vmin solid var(--text-secondary);
+    border-radius: 50%;
+    padding: 0.4vmin 1.8vmin;
+}
+
+.services-main .help-section .service .service-name {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.services-main .commitment-section {
+    padding: 10vmin 10vmin;
+}
+
+.services-main .commitment-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+    font-weight: 400;
+}
+
+.services-main .commitment-section .commitment {
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 31%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.services-main .commitment-section .commitment i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.services-main .commitment-section .commitment .commitment-name {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.services-main .services-contact-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/sevices-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.services-main .services-contact-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.services-main .services-contact-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.services-main .services-contact-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+
+.services-main .services-contact-section button {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 7vmin;
+    transition: 0.3s;
+}
+
+.services-main .services-contact-section button:hover {
+    background-color: var(--hover-color);
+}
+
+@media (max-width: 768px) {
+    .services-main .area-section .area {
+        width: 100%;
+    }
+
+    .services-main .area-section .areas {
+        gap: 4vmin 0vmin;
+    }
+
+    .services-main .area-section .service {
+        width: 100%;
+    }
+
+    .services-main .area-section .services {
+        gap: 4vmin 0vmin;
+    }
+
+    .services-main .help-section .service {
+        padding: 4vmin 0vmin;
+        width: 100%;
+        border: none !important;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1350px) {
+    .services-main .area-section .area {
+        width: 47.5%;
+    }
+
+    .services-main .area-section .areas {
+        gap: 4vmin 0vmin;
+    }
+
+    .services-main .area-section .service {
+        width: 48.5%;
+    }
+
+    .services-main .area-section .services {
+        gap: 4vmin 0vmin;
+    }
+    .services-main .help-section .service {
+        padding: 4vmin 5.5vmin;
+        width: 33.333%;
+        /* border: none !important; */
+    }
+}

@@ -1,0 +1,460 @@
+.home-main .hero-section {
+    height: 100vh;
+    padding: 5vmin 10vmin 0vmin;
+
+    background-image: url(../../assets/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.home-main .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+html[lang="en"] .home-main .hero-section::before {
+    background: linear-gradient(to right,
+            var(--background-color) 0%,
+            #101820d2 40%,
+            #101820af 65%,
+            #1018202a 100%);
+}
+
+html[lang="ar"] .home-main .hero-section::before {
+    background: linear-gradient(to left,
+            var(--background-color) 0%,
+            #101820d2 40%,
+            #101820af 65%,
+            #1018202a 100%);
+}
+
+.home-main .hero-text {
+    position: absolute;
+    top: 0vmin;
+    height: 100vh;
+    padding: 5vmin 10vmin 0vmin;
+}
+
+.home-main .hero-text h1 {
+    font-size: 7vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.3vmin;
+    line-height: 10vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .hero-text p {
+    font-size: 3.2vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+}
+
+.home-main .hero-text .hero-buttons {
+    margin-top: 6vmin;
+}
+
+.home-main .hero-text .hero-buttons .link:first-child button {
+    background-color: var(--text-secondary);
+    color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 3vmin;
+    transition: 0.3s;
+}
+
+.home-main .hero-text .hero-buttons .link:last-child button {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 3vmin;
+    transition: 0.3s;
+}
+
+.home-main .hero-text .hero-buttons .link:last-child button:hover {
+    background-color: var(--hover-color);
+}
+
+.home-main .hero-text .hero-buttons .link:first-child button:hover {
+    background-color: var(--hover-color);
+    color: var(--text-secondary);
+}
+
+.home-main .home-about-section {
+    padding: 10vmin 10vmin;
+}
+
+.home-main .home-about-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.home-main .home-about-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .home-about-section p {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+
+.home-main .home-about-section button {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 3vmin;
+    transition: 0.3s;
+}
+
+.home-main .home-about-section button:hover {
+    background-color: var(--hover-color);
+}
+
+
+.home-main .area-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/area-background.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.home-main .area-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.home-main .area-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.home-main .area-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .area-section p {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .area-section .areas {
+    gap: 4vmin;
+}
+
+.home-main .area-section .area {
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 28%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.home-main .area-section .area i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.home-main .area-section .area .area-name {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.home-main .philosophy-section {
+    padding: 10vmin 10vmin;
+}
+
+.home-main .philosophy-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.home-main .philosophy-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .philosophy-section p {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 0vmin !important;
+}
+
+.home-main .home-services-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/sevices-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.home-main .home-services-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.home-main .home-services-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+    font-weight: 400;
+}
+
+.home-main .home-services-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .home-services-section p {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+/* .home-main .home-services-section .services{
+    gap: 4vmin;
+} */
+.home-main .home-services-section .service {
+    background-color: var(--background-color);
+    padding: 4vmin 5.5vmin;
+    width: 23.8%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+
+.home-main .home-services-section .service i {
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+
+.home-main .home-services-section .service .service-name {
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.home-main .home-location-section {
+    padding: 10vmin 10vmin;
+}
+
+.home-main .home-location-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.home-main .home-location-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+
+.home-main .home-location-section .location:first-of-type {
+    margin-bottom: 2vmin;
+}
+
+.home-main .home-location-section .location i {
+    font-size: 3.5vmin;
+    color: var(--text-secondary);
+}
+
+html[lang="en"] .home-main .home-location-section .location i {
+    margin-right: 3vmin;
+}
+
+html[lang="ar"] .home-main .home-location-section .location i {
+    margin-left: 3vmin;
+}
+
+.home-main .home-location-section .location div {
+    font-size: 2.7vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.1vmin;
+}
+
+.home-main .home-location-section .location div span {
+    font-size: 2.8vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.1vmin;
+    font-weight: 700;
+}
+
+.home-main .home-contact-section {
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/contact-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+
+.home-main .home-contact-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.home-main .home-contact-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+
+.home-main .home-contact-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+
+.home-main .home-contact-section button {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 7vmin;
+    transition: 0.3s;
+}
+
+.home-main .home-contact-section button:hover {
+    background-color: var(--hover-color);
+}
+
+@media (max-width: 768px) {
+    .home-main .area-section .area {
+        width: 100%;
+    }
+
+    .home-main .home-services-section .service {
+        width: 100%;
+    }
+
+    .home-main .home-services-section .services {
+        gap: 4vmin 0vmin;
+    }
+
+    /* .home-main .area-section {
+        background-position: left;
+    } */
+}
+
+@media (min-width: 769px) and (max-width: 1350px) {
+    .home-main .area-section .area {
+        width: 47.5%;
+    }
+
+    .home-main .home-services-section .service {
+        width: 48.5%;
+    }
+
+    .home-main .home-services-section .services {
+        gap: 4vmin 0vmin;
+    }
+    /* .home-main .area-section {
+        background-position: left;
+    } */
+}

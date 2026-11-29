@@ -1,0 +1,332 @@
+.contact-main .hero-section {
+    /* height: 60vh; */
+    /* padding: 8vmin 10vmin 0vmin; */
+    padding: 22vmin 10vmin 11vmin;
+
+    background-image: url(../../assets/contact-background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.contact-main .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d3 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d3 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.contact-main .hero-text h1 {
+    font-size: 5vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.3vmin;
+    /* line-height: 10vmin; */
+    margin-bottom: 3vmin !important;
+    padding-bottom: 0vmin !important;
+}
+
+.contact-main .hero-text h3 {
+    font-size: 3.2vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.contact-main .hero-text p {
+    font-size: 2.8vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+
+.contact-main .contact-div {
+    padding: 10vmin 10vmin;
+}
+
+.contact-main .form-section {
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 5vmin 5vmin;
+}
+
+.contact-main .form-section h5 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+    text-align: center;
+}
+
+.contact-main .form-section p {
+    text-align: center;
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+
+.contact-main .form-section form .input {
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+/* .contact-main .form-section form select{
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+} */
+/* .contact-main .form-section form textarea{
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+} */
+.contact-main .form-section form label {
+    font-size: 2.5vmin;
+    color: var(--text-primary);
+}
+
+.contact-main .form-section .check {
+    margin-bottom: 3vmin;
+}
+
+html[lang="en"] .contact-main .form-section form label {
+    margin-left: 3vmin;
+}
+
+html[lang="ar"] .contact-main .form-section form label {
+    margin-right: 3vmin;
+}
+
+.contact-main .form-section form button {
+    background-color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 0vmin;
+    color: var(--background-color);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.contact-main .form-section form button:hover {
+    background-color: var(--hover-color);
+    color: var(--text-secondary);
+}
+
+.contact-main .form-section form .input::placeholder {
+    color: var(--text-secondary);
+}
+
+.contact-main .form-section form input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* .contact-main .form-section form textarea::placeholder{
+    color: var(--text-secondary);
+} */
+.international-phone-input {
+    /* width: 100%;
+  min-height: 50px;
+  border: 1px solid #C6AD83;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: transparent;
+  direction: ltr; */
+    background-color: var(--background-color);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+.international-phone-input input {
+    background-color: var(--background-color);
+    border: none;
+    color: var(--text-primary);
+}
+
+/* .international-phone-input .phone-input-wrapper{
+    padding-right: 5vmin !important;
+} */
+form input:focus {
+    box-shadow: 0vmin 0vmin 0.5vmin var(--text-secondary) !important;
+    outline: none !important;
+}
+
+.international-phone-input input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* .international-phone-input input:focus .international-phone-input .PhoneInput{
+    box-shadow: 0vmin 0vmin 0.5vmin var(--text-secondary) !important;
+} */
+form textarea:focus {
+    box-shadow: 0vmin 0vmin 0.5vmin var(--text-secondary) !important;
+    outline: none !important;
+}
+
+.international-phone-input.rtl {
+    direction: rtl;
+}
+
+.international-phone-input.ltr {
+    direction: ltr;
+}
+
+.international-phone-input.rtl .PhoneInputInput {
+    text-align: right;
+}
+
+.international-phone-input.ltr .PhoneInputInput {
+    text-align: left;
+}
+
+.international-phone-input.rtl .PhoneInputCountry {
+    margin-right: 0vmin;
+    margin-left: 1vmin;
+}
+
+.international-phone-input.rtl .PhoneInputCountrySelectArrow {
+    margin-right: 1.5vmin;
+    margin-left: 0vmin;
+}
+
+.international-phone-input.ltr .PhoneInputCountrySelectArrow {
+    margin-left: 1.5vmin;
+    margin-right: 0vmin;
+}
+
+.contact-main .info-section h3 {
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+    font-weight: 400;
+}
+
+.contact-main .info-section .info {
+    margin-bottom: 3vmin;
+}
+
+.contact-main .info-section .info i {
+    color: var(--text-secondary);
+    font-size: 3vmin;
+}
+
+html[lang="en"] .contact-main .info-section .info i {
+    margin-right: 3vmin;
+}
+
+html[lang="ar"] .contact-main .info-section .info i {
+    margin-left: 3vmin;
+}
+
+.contact-main .info-section .info div {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+}
+
+.contact-main .info-section .info a {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    text-decoration: none;
+}
+
+.contact-main .info-section .info div span {
+    color: var(--text-secondary);
+    font-size: 2.8vmin;
+    font-weight: 600;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #101820c4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.msg {
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 5vmin 13vmin;
+}
+
+.msg i {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+}
+
+.msg div {
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+    margin-top: 2vmin;
+}
+
+.msg button {
+    font-size: 2.7vmin;
+    color: var(--text-primary);
+    background-color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 0.8vmin 4vmin;
+    transition: 0.3s;
+}
+
+.msg button:hover {
+    background-color: var(--hover-color);
+}
+
+@media (max-width: 991px) {
+    .contact-main .form-section{
+        margin-bottom: 10vmin;
+    }
+}

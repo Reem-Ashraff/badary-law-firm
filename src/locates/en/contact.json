@@ -1,0 +1,30 @@
+{
+    "title": "__ CONTACT US __",
+    "heading": "We're Here to Help",
+    "description": "Get in touch with Mahmoud Badary Law Firm & Legal Consultancy for legal inquiries and consultation requests.",
+    "form-heading": "Request a Legal Consultation",
+    "form-description": "Fill out the form below with your contact details and inquiry, and our office will get in touch with you.",
+    "form-name": "Full Name",
+    "form-age": "Age",
+    "form-phone": "Phone Number",
+    "form-area": "Legal Practice Area",
+    "form-inquiry": "Legal Inquiry",
+    "form-agreement": "I agree to the Privacy Policy and the processing of my personal data for the purpose of handling my consultation request.",
+    "form-btn": "Send Consultation Request",
+    "info-title": "__ CONTACT DETAILS __",
+    "mobile": "+201557097050",
+    "whatsapp": "+201026200789",
+    "facebook":"Facebook Page",
+    "locations": [
+        {
+            "icon": "bi bi-geo-alt",
+            "title": "Assiut Office:",
+            "location": "32 El Gomhoria Street, Om El Qura Tower, Assiut, Egypt."
+        },
+        {
+            "icon": "bi bi-geo-alt",
+            "title": "Cairo Office:",
+            "location": "Nasr City, Cairo, Egypt."
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "hero-title": "__ OUR LEGAL SERVICES __",
+    "hero-heading": "Legal Services Built on Professionalism and Strong Advocacy.",
+    "hero-description":"We provide legal services across various practice areas, with a commitment to professionalism and confidentiality.",
+    "areas-title": "__ Legal Practice Areas __",
+    "areas": [
+        {
+            "logo": "bi bi-bank",
+            "name": "Civil & Commercial Cases"
+        },
+        {
+            "logo": "bi bi-shield-exclamation",
+            "name": "Criminal Cases"
+        },
+        {
+            "logo": "bi bi-people",
+            "name": "Family & Personal Status Cases"
+        }
+    ],
+    "services-title": "__ Legal Services __",
+    "services": [
+        {
+            "logo": "bi bi-chat-square-text",
+            "name": "Legal Consultation"
+        },
+        {
+            "logo": "bi bi-file-earmark-text",
+            "name": "Contract Drafting & Review"
+        },
+        {
+            "logo": "bi bi-file-earmark-check",
+            "name": "Powers of Attorney"
+        },
+        {
+            "logo": "bi bi-clipboard2-check",
+            "name": "Legal Procedures"
+        }
+    ],
+    "help-title": "__ How We Can Help? __",
+    "items": [
+        {
+            "number": "01",
+            "title": "Share Your Inquiry"
+        },
+        {
+            "number": "02",
+            "title": "Understand Your Legal Needs"
+        },
+        {
+            "number": "03",
+            "title": "Contact Our Office"
+        }
+    ],
+    "commitment-title":"__ Our Commitment __",
+    "commitments":[
+        {
+            "icon":"bi bi-briefcase",
+            "name":"Professionalism"
+        },
+        {
+            "icon":"bi bi-shield-lock",
+            "name":"Confidentiality"
+        },{
+            "icon":"bi bi-patch-check",
+            "name":"Commitment"
+        }
+    ],
+    "cta-title":"__ Need Legal Guidance? __",
+    "cta-heading":"Contact us to share your inquiry and learn about the next steps.",
+    "cta-btn":"Contact Us"
+}

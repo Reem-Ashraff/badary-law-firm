@@ -1,0 +1,404 @@
+.about-main .hero-section {
+    /* height: 60vh; */
+    padding: 20vmin 10vmin 13vmin;
+
+    background-image: url(../../assets/sevices-background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    isolation: isolate;
+}
+
+.about-main .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+        #10182077 0%,
+        #101820b0 10%,
+        #101820d3 22%,
+        #101820f8 35%,
+        #101820 50%,
+        #101820f8 65%,
+        #101820d3 78%,
+        #101820b0 85%,
+        #10182077 100%
+    );
+}
+.about-main .hero-text h1{
+    font-size: 5vmin;
+    color: var(--text-primary);
+    letter-spacing: 0.3vmin;
+    margin-bottom: 3vmin !important;
+    padding-bottom: 0vmin !important;
+}
+.about-main .hero-text h3{
+    font-size: 3.2vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 3vmin;
+}
+.about-main .hero-text p{
+    font-size: 2.8vmin;
+    color: var(--text-secondary);
+    letter-spacing: 0.2vmin;
+    margin-bottom: 0vmin;
+}
+
+.about-main .who-section{
+    padding: 10vmin 10vmin;
+}
+.about-main .who-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .who-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .who-section p{
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+.about-main .who-section p:last-child{
+    margin-bottom: 0vmin;
+}
+
+.about-main .what-section{
+    padding: 10vmin 10vmin;
+    /* background-image: url(../../assets/areas-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate; */
+}
+/* .about-main .what-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+        #10182077 0%,
+        #101820b0 10%,
+        #101820d3 22%,
+        #101820f8 35%,
+        #101820 50%,
+        #101820f8 65%,
+        #101820d3 78%,
+        #101820b0 85%,
+        #10182077 100%
+    );
+} */
+.about-main .what-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .what-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .what-section p{
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .what-section .subtitle{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.07vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .what-section .services{
+    margin-bottom: 5vmin;
+}
+.about-main .what-section .service{
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 23.8%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+.about-main .what-section .service i{
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+.about-main .what-section .service .service-name{
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+/* .about-main .what-section .areas{
+    gap: 4vmin;
+} */
+.about-main .what-section .area{
+    background-color: var(--background-color);
+    padding: 3.5vmin 5.5vmin;
+    width: 32.3%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+.about-main .what-section .area i{
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+.about-main .what-section .area .area-name{
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.about-main .purpose-section{
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/contact-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+.about-main .purpose-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+        #10182077 0%,
+        #101820b0 10%,
+        #101820d3 22%,
+        #101820f8 35%,
+        #101820 50%,
+        #101820f8 65%,
+        #101820d3 78%,
+        #101820b0 85%,
+        #10182077 100%
+    );
+}
+.about-main .purpose-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .purpose-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .purpose-section p{
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 0vmin;
+}
+
+
+.about-main .commitment-section{
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/area-background.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+.about-main .commitment-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+        #10182077 0%,
+        #101820b0 10%,
+        #101820d3 22%,
+        #101820f8 35%,
+        #101820 50%,
+        #101820f8 65%,
+        #101820d3 78%,
+        #101820b0 85%,
+        #10182077 100%
+    );
+}
+.about-main .commitment-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .commitment-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+.about-main .commitment-section .commitment{
+    background-color: var(--background-color);
+    /* padding: 4.5vmin 5.5vmin; */
+    padding: 4.5vmin 4.5vmin;
+    /* width: 32.3%; */
+    width: 32.5%;
+    border-radius: 0.5vmin;
+    border: 0.2vmin solid var(--text-secondary);
+}
+.about-main .commitment-section .commitment i{
+    color: var(--text-secondary);
+    font-size: 4.7vmin;
+    margin-bottom: 1.5vmin;
+}
+.about-main .commitment-section .commitment .commitment-name{
+    color: var(--text-secondary);
+    font-size: 2.6vmin;
+    letter-spacing: 0.07vmin;
+    font-weight: 500;
+    margin-bottom: 2vmin;
+}
+.about-main .commitment-section .commitment .commitment-description{
+    color: var(--text-primary);
+    font-size: 2.5vmin;
+    letter-spacing: 0.07vmin;
+}
+
+.about-main .philosophy-section{
+    padding: 10vmin 10vmin;
+}
+.about-main .philosophy-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .philosophy-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 4vmin;
+}
+.about-main .philosophy-section p{
+    color: var(--text-primary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 0vmin !important;
+}
+
+.about-main .about-contact-section{
+    padding: 10vmin 10vmin;
+    background-image: url(../../assets/contact-background.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+}
+.about-main .about-contact-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* background: linear-gradient(to right,
+        #1018207e 0%,
+        #101820d5 10%,
+        var(--background-color) 40%,
+        var(--background-color) 50%,
+        var(--background-color) 60%,
+        #101820d5 85%,
+        #1018202a 100%
+    ); */
+    background: linear-gradient(to right,
+        #10182077 0%,
+        #101820b0 10%,
+        #101820d3 22%,
+        #101820f8 35%,
+        #101820 50%,
+        #101820f8 65%,
+        #101820d3 78%,
+        #101820b0 85%,
+        #10182077 100%
+    );
+}
+.about-main .about-contact-section h3{
+    color: var(--text-secondary);
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 3vmin;
+    font-weight: 400;
+}
+.about-main .about-contact-section h5{
+    color: var(--text-secondary);
+    font-size: 4vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 5vmin;
+}
+.about-main .about-contact-section button{
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    font-size: 2.7vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1.2vmin 7vmin;
+    transition: 0.3s;
+}
+.about-main .about-contact-section button:hover{
+    background-color: var(--hover-color);
+}
+
+@media (max-width: 768px) {
+    .about-main .commitment-section .commitment{
+        width: 100%;
+    }
+    .about-main .commitment-section .commitments{
+        gap: 4vmin 0vmin;
+    }
+    .about-main .what-section .service{
+        width: 100%;
+    }
+    .about-main .what-section .services{
+        gap: 4vmin 0vmin;
+    }
+    .about-main .what-section .area{
+        width: 100%;
+    }
+    .about-main .what-section .areas{
+        gap: 4vmin 0vmin;
+    }
+}
+@media (max-width: 1350px) {
+    .about-main .commitment-section .commitment{
+        width: 100%;
+    }
+    .about-main .commitment-section .commitments{
+        gap: 4vmin 0vmin;
+    }
+}
+@media (min-width: 769px) and (max-width: 1350px) {
+    .about-main .what-section .service{
+        width: 48%;
+    }
+    .about-main .what-section .services{
+        gap: 4vmin 0vmin;
+    }
+    .about-main .what-section .area{
+        width: 48%;
+    }
+    .about-main .what-section .areas{
+        gap: 4vmin 0vmin;
+    }
+}

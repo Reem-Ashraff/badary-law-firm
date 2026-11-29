@@ -5,9 +5,25 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color) !important;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+*{
+  margin: 0;
+}
+
+:root{
+  --background-color: #101820;
+  --card-color: #192630;
+  --secondary-color: #263642;
+  --text-primary: #E8DCC5;
+  /* --text-secondary: #C5A46D; */
+  --text-secondary: #d49f63;
+  --hover-color: #d49f6310;
+  --border-color: #d49f6350;
 }
