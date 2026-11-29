@@ -26,7 +26,7 @@ const ContractDrafting = () => {
     });
     const isArabic = document.documentElement.lang === "ar";
     const [message, setMessage] = useState("");
-    const [messageType, setMessageType] = useState("");
+    const [setMessageType] = useState("");
     const [loading, setLoading] = useState(false);
     const [closed, setClosed] = useState(true)
 
