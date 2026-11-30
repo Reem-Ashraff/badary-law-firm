@@ -8,6 +8,7 @@ import enContact from "./locates/en/contact.json";
 import enFooter from "./locates/en/footer.json";
 import enServices from "./locates/en/services.json";
 import enContract from "./locates/en/contract.json";
+import enDashoard from "./locates/en/dashboard.json";
 
 import arHeader from "./locates/ar/header.json";
 import arHome from "./locates/ar/home.json";
@@ -16,6 +17,7 @@ import arContact from "./locates/ar/contact.json";
 import arFooter from "./locates/ar/footer.json";
 import arServices from "./locates/ar/services.json";
 import arContract from "./locates/ar/contract.json";
+import arDashboard from "./locates/ar/dashboard.json";
 
 const currentLanguage =
   localStorage.getItem("language") || "ar";
@@ -32,7 +34,8 @@ i18n
           contact: enContact,
           footer: enFooter,
           services: enServices,
-          contract: enContract
+          contract: enContract,
+          dashboard: enDashoard
         },
       },
 
@@ -44,7 +47,8 @@ i18n
           contact: arContact,
           footer: arFooter,
           services: arServices,
-          contract: arContract
+          contract: arContract,
+          dashboard: arDashboard
         },
       },
     },

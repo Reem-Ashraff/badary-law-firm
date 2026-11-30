@@ -1,0 +1,147 @@
+.login-main {
+    height: 100vh;
+    background-image: url(../../assets/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    isolation: isolate;
+    padding: 10vmin 10vmin;
+}
+
+.login-main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to right,
+            #10182077 0%,
+            #101820b0 10%,
+            #101820d8 22%,
+            #101820f8 35%,
+            #101820 50%,
+            #101820f8 65%,
+            #101820d8 78%,
+            #101820b0 85%,
+            #10182077 100%);
+}
+
+.login-main .logo {
+    width: 7%;
+    margin-bottom: 2vmin;
+}
+
+.login-main .head {
+    margin-bottom: 5vmin;
+}
+
+.login-main .head h1 {
+    color: var(--text-secondary);
+    font-size: 5vmin;
+    margin-bottom: 2vmin;
+}
+
+.login-main .head h2 {
+    color: var(--text-secondary);
+    font-size: 4vmin;
+}
+
+.login-main h3 {
+    color: var(--text-primary);
+    font-size: 3vmin;
+    letter-spacing: 0.1vmin;
+    margin-bottom: 7vmin;
+}
+
+.login-main form {
+    width: 50%;
+}
+
+.login-main form .input {
+    background-color: transparent;
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    padding: 1.5vmin 3vmin;
+    font-size: 2.5vmin;
+    margin-bottom: 3vmin;
+    color: var(--text-primary);
+}
+
+.login-main form .input::placeholder {
+    color: var(--border-color);
+}
+
+.login-main form button {
+    background-color: var(--text-secondary);
+    border: 0.2vmin solid var(--text-secondary);
+    border-radius: 0.5vmin;
+    color: var(--background-color);
+    font-size: 2.5vmin;
+    letter-spacing: 0.1vmin;
+    padding: 1vmin 2vmin;
+    margin-top: 2vmin;
+    transition: 0.3s;
+}
+
+.login-main form button:hover {
+    background-color: var(--hover-color);
+    color: var(--text-secondary);
+}
+
+.lang-btn {
+    position: absolute;
+    top: 0vmin;
+    right: 0vmin;
+    padding: 3vmin 5vmin;
+    color: var(--text-secondary);
+    border: 0.2vmin solid transparent;
+    border-radius: 0.5vmin;
+    background-color: transparent;
+    font-size: 2.5vmin;
+    letter-spacing: 0.1vmin;
+    transition: 0.3s;
+    font-weight: 350;
+}
+
+.lang-btn:hover {
+    color: var(--text-primary);
+}
+
+/* @media (max-width: 768px) {
+    .login-main::before {
+        background: linear-gradient(to right,
+                #10182077 0%,
+                #101820b0 10%,
+                #101820de 22%,
+                #101820f8 35%,
+                #101820 50%,
+                #101820f8 65%,
+                #101820d8 78%,
+                #101820b0 85%,
+                #10182077 100%);
+    }
+} */
+
+@media (max-width: 992px) {
+    .login-main .logo {
+        width: 17%;
+    }
+
+    .login-main form {
+        width: 100%;
+    }
+
+    .lang-btn {
+        padding: 5vmin 7vmin;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1350px) {
+    .login-main .logo {
+        width: 11%;
+    }
+
+    .login-main form {
+        width: 80%;
+    }
+}
